@@ -1,0 +1,13 @@
+# Data (Inside Airbnb, shared separately)
+data/
+*.csv
+
+# Environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Course material, teammate drafts and report drafts
+Resources/
+*.docx
+*.pdf
