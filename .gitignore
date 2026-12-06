@@ -7,7 +7,17 @@ data/
 __pycache__/
 .ipynb_checkpoints/
 
-# Course material, teammate drafts and report drafts
+# Course material and teammate drafts
 Resources/
 *.docx
 *.pdf
+
+# Report: keep the LaTeX source and the compiled PDF, ignore the build files
+!report/report.pdf
+report/*.aux
+report/*.fdb_latexmk
+report/*.fls
+report/*.log
+report/*.out
+report/*.synctex.gz
+report/*.toc
