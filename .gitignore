@@ -12,8 +12,9 @@ Resources/
 *.docx
 *.pdf
 
-# Report: keep the LaTeX source and the compiled PDF, ignore the build files
+# Report and slides: keep the LaTeX source and the PDFs, ignore the build files
 !report/report.pdf
+!presentation/presentation.pdf
 report/*.aux
 report/*.fdb_latexmk
 report/*.fls
