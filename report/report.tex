@@ -24,7 +24,7 @@
 \pagestyle{fancy}
 \setlength{\headheight}{14pt}
 \fancyhf{}
-\fancyhead[L]{[GROUP NUMBER]}
+\fancyhead[L]{Group 19}
 \fancyhead[C]{2026 - 2027}
 \fancyhead[R]{Big Data Management and Analytics}
 \fancyfoot[C]{\thepage}
@@ -46,25 +46,25 @@
 
 \begin{center}
 {\Large\bfseries Pricing a Night in Florence: Predicting Airbnb Prices from Property Characteristics}\\[0.75em]
-{\normalsize BM04BIM Big Data Management and Analytics: Group Project, Part B}\\
-{\normalsize [MEMBER 1], [MEMBER 2], [MEMBER 3], [MEMBER 4], [MEMBER 5]}\\
-{\normalsize Academic Year 2026--2027}
+{\normalsize BM04BIM Big Data Management and Analytics: Group Project, Part B, 2026--2027}\\
+{\small Group 19: Sofia Bruni (756771), Michele Turco (828380), Mattia Fai (827597),}\\
+{\small Alessandro Sangalli (827653), Alessandro Ugo Bizzarri (827754)}
 \end{center}
 
-\noindent\textbf{Dataset:} \texttt{listings.csv} for Florence (scraped on 20--21 September 2026), from the Inside Airbnb open data portal: \url{https://insideairbnb.com/get-the-data/}.\\
+\noindent\textbf{Dataset:} \texttt{listings.csv} for Florence (Inside Airbnb, scraped on 20--21 September 2026): \url{https://insideairbnb.com/get-the-data/} and \url{https://insideairbnb.com/florence/}.\\
 \textbf{Code:} \texttt{florence\_airbnb\_prices.ipynb} (submitted with this report).
 
 %% =========================================================================
 \section{Data Selection}
 %% =========================================================================
-The dataset comes from Inside Airbnb, an independent project that collects through web scraping the public information shown on the Airbnb website for a given city. We use the snapshot of Florence collected on 20--21 September 2026, which contains 13,571 listings and 90 columns. The unit of observation is one Airbnb listing, and the target variable is \texttt{price}, the nightly asking price of the listing. The dataset is rich enough for a meaningful analysis, because it combines information on the property (size, room type, amenities), on its location (neighbourhood and coordinates) and on the reputation of the listing and of its host (reviews, superhost status). [DISCLOSURE OF EXISTING ANALYSES CONSULTED, OR A STATEMENT THAT NONE WERE CONSULTED.]
+The dataset comes from Inside Airbnb, an independent project that collects through web scraping the public information shown on the Airbnb website for a given city. We use the snapshot of Florence collected on 20--21 September 2026, which contains 13,571 listings and 90 columns. The unit of observation is one Airbnb listing, and the target variable is \texttt{price}, the nightly asking price of the listing. The dataset is rich enough for a meaningful analysis, because it combines information on the property (size, room type, amenities), on its location (neighbourhood and coordinates) and on the reputation of the listing and of its host (reviews, superhost status). We did not consult any existing analyses, notebooks or solutions based on this dataset: all the questions, analytical choices and conclusions are our own.
 
 %% =========================================================================
 \section{Data Description}
 %% =========================================================================
 The relevant stakeholder is a host (or a property manager) in Florence who has to decide what nightly price to ask for a property. Out of the 90 columns we use the 15 that describe the property, its location and its reputation, since these are the characteristics that a host knows before choosing the price. Table~\ref{tab:dictionary} reports the data dictionary of the variables used, together with the variables that we derived from them in the data preparation (Section~\ref{sec:preparation}).
 
-\begin{table}[H]
+\begin{table}[htbp]
 \centering
 \small
 \begin{tabular}{p{0.38\textwidth}p{0.54\textwidth}}
